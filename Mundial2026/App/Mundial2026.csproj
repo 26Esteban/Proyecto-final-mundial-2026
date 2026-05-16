@@ -1,0 +1,20 @@
+<Project Sdk="Microsoft.NET.Sdk">
+
+  <PropertyGroup>
+    <OutputType>WinExe</OutputType>
+    <TargetFramework>net8.0-windows</TargetFramework>
+    <UseWindowsForms>true</UseWindowsForms>
+    <Nullable>enable</Nullable>
+    <ImplicitUsings>enable</ImplicitUsings>
+    <AssemblyName>Mundial2026</AssemblyName>
+    <RootNamespace>Mundial2026</RootNamespace>
+  </PropertyGroup>
+
+  <ItemGroup>
+    <!-- SQL Server driver oficial de Microsoft -->
+    <PackageReference Include="Microsoft.Data.SqlClient" Version="5.2.1" />
+    <!-- Generación de PDF sin frameworks externos pesados -->
+    <PackageReference Include="itext7" Version="8.0.4" />
+  </ItemGroup>
+
+</Project>

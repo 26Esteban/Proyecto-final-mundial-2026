@@ -1,0 +1,28 @@
+{
+    "version": "0.2.0",
+    "configurations": [
+        {
+            "name": "▶ Ejecutar Mundial 2026",
+            "type": "coreclr",
+            "request": "launch",
+            "preLaunchTask": "build",
+            "program": "${workspaceFolder}/Mundial2026/App/bin/Debug/net8.0-windows/Mundial2026.exe",
+            "args": [],
+            "cwd": "${workspaceFolder}/Mundial2026/App",
+            "stopAtEntry": false,
+            "console": "internalConsole"
+        },
+        {
+            "name": "🐛 Depurar Mundial 2026",
+            "type": "coreclr",
+            "request": "launch",
+            "preLaunchTask": "build",
+            "program": "${workspaceFolder}/Mundial2026/App/bin/Debug/net8.0-windows/Mundial2026.exe",
+            "args": [],
+            "cwd": "${workspaceFolder}/Mundial2026/App",
+            "stopAtEntry": false,
+            "console": "internalConsole",
+            "justMyCode": true
+        }
+    ]
+}

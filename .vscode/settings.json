@@ -1,0 +1,20 @@
+{
+    // Carpeta raíz del proyecto C#
+    "dotnet.defaultSolution": "Mundial2026/App/Mundial2026.csproj",
+
+    // Ocultar carpetas de compilación en el explorador
+    "files.exclude": {
+        "**/bin": true,
+        "**/obj": true
+    },
+
+    // Formato al guardar
+    "editor.formatOnSave": true,
+    "editor.tabSize": 4,
+
+    // Extensión C# — resaltado y autocompletado
+    "csharp.semanticHighlighting.enabled": true,
+
+    // Mostrar errores inline
+    "editor.lightbulb.enabled": "on"
+}
